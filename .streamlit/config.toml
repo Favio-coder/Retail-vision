@@ -1,0 +1,7 @@
+[server]
+# Videos de cámara pueden pesar bastante (en MB).
+maxUploadSize = 4096
+headless = true
+
+[browser]
+gatherUsageStats = false

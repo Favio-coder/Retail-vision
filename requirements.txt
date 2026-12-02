@@ -1,0 +1,10 @@
+# PyTorch solo CPU: mucho más liviano que la versión con CUDA (necesario en Streamlit Cloud).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+ultralytics
+opencv-python
+lap
+streamlit
+pandas
+imageio-ffmpeg

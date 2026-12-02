@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ultralytics/
+models/*.pt
+!models/yolo26n.pt
+data/videos/*
+!data/videos/.gitkeep
+results/*
+!results/.gitkeep
+
+.claude/
